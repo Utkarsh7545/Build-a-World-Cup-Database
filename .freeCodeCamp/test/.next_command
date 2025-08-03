@@ -1,0 +1,40 @@
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+psql --username=freecodecamp --dbname=postgres
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+CREATE DATABASE worldcup
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+chmod +x insert_data.sh queries.sh
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+./insert_data.sh
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+pg_dump -cC --inserts -U freecodecamp worldcup > worldcup.sql
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+./queries.sh
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+diff <(./queries.sh) expected_output.txt
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+chmod +x queries.sh
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+./queries.sh
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+diff <(./queries.sh) expected_output.txt
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+./queries.sh
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+diff <(./queries.sh) expected_output.txt
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
