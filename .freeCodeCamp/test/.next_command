@@ -38,3 +38,22 @@ history -a
 diff <(./queries.sh) expected_output.txt
 echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
 history -a
+git status
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git remote -v
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git remote set-url origin https://github.com/Utkarsh7545/Build-a-World-Cup-Database.git
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git remote add origin https://github.com/Utkarsh7545/Build-a-World-Cup-Database.git
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git remote -v
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git status
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git add .
